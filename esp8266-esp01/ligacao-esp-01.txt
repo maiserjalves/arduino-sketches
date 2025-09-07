@@ -1,0 +1,19 @@
+Visto de cima:
+
+TX  CH_PD  RST  3,3v
+GND GPIO2 GPIO0 RX
+
+VCC -> 3,3V
+GND -> GND
+TX -> TX do arduino
+RX -> RX do arduino
+CH_PD -> 3,3v
+GPIO2 -> 3,3v   | modo
+GPIO0 -> GND    | bootloader   
+
+
+Remember that the 
+GPIO0 pin must be pulled to GND, 
+and the 
+GPIO2 pin must be pulled HIGH, to +3.3V, 
+to enable bootloader mode.
